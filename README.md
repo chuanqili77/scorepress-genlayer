@@ -36,3 +36,10 @@ Use `VITE_BROWSER_ACCEPTANCE=1 npm run dev` for testing with independent in-memo
 ## Limitations
 
 Scorepress supports games with an explicit Final status and sequential inning lines. Published editions describe the audit-time source and do not update automatically when MLB revises data. The app is independent and does not claim to be MLB's official publication. An editor's wallet establishes control of its own issue. Featured issues have curated receipt links, and user-created issues show the originating session's links when available.
+
+## Live acceptance
+
+- [Script evidence](evidence/script.json) contains the retrieved final-game feed subset, a clean publication, and a same-total mismatch that required a new version. It retains failed publication attempts and final readbacks for both versions.
+- [Browser evidence](evidence/browser.json) covers real in-browser signing with two independent ephemeral accounts, an on-chain publication, and a downloaded JSON score sheet. The browser runner forwarded production RPC requests without replacing their results.
+- [Initial browser draft](evidence/browser-initial-draft.json) records a real filed draft from the first browser attempt. Its audit was not broadcast after the signer changed.
+- Wallet UI checks used controlled EIP-6963 and EIP-1193 providers. Real extension signing and physical mobile devices were outside the recorded run.

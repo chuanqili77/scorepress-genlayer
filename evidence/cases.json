@@ -20,5 +20,15 @@
       "Correction audit": "0x19e470a49b457f43db24eee4f339dda6aba7930362c6142de588b2e417cecc4a",
       "Publication": "0xfbd68f5fadd73dde4c75bff988beac92fcb67518b8c29001d48687064b5df789"
     }
+  },
+  {
+    "id": 4,
+    "title": "Browser-published edition",
+    "version": 1,
+    "transactions": {
+      "Browser filing": "0xe66829fb5ebdb957ab726faed14a59e5dcf44f6433d274cd14d7c1399d2640b8",
+      "Browser audit": "0xc8977448f88bc261ed41c4692cb6ae442919d55f03cbd5e88c4e88fe01e3d0fd",
+      "Browser publication": "0x8ffa13cddc40dbe9fb49894f56bff1ec1a9315bc9bf57b22f92ea237eff7b562"
+    }
   }
 ]
