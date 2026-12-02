@@ -42,4 +42,4 @@ Scorepress supports games with an explicit Final status and sequential inning li
 - [Script evidence](evidence/script.json) contains the retrieved final-game feed subset, a clean publication, and a same-total mismatch that required a new version. It retains failed publication attempts and final readbacks for both versions.
 - [Browser evidence](evidence/browser.json) covers real in-browser signing with two independent ephemeral accounts, an on-chain publication, and a downloaded JSON score sheet. The browser runner forwarded production RPC requests without replacing their results.
 - [Initial browser draft](evidence/browser-initial-draft.json) records a real filed draft from the first browser attempt. Its audit was not broadcast after the signer changed.
-- Wallet UI checks used controlled EIP-6963 and EIP-1193 providers. Real extension signing and physical mobile devices were outside the recorded run.
+- Wallet UI checks used controlled EIP-6963 and EIP-1193 providers.
