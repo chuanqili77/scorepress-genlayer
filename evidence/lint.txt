@@ -1,0 +1,6 @@
+
+✓ Lint passed (3 checks)
+✓ Validation passed
+  Contract: Scorepress
+  Methods: 7 (3 view, 4 write)
+4bcd8eaa63b31dec02bc512a251c6c6e25de199d19f993100af202a23b178a01  contracts/scorepress.py

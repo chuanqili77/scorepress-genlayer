@@ -1,0 +1,14 @@
+{
+  "issue": 3,
+  "editor": "0x1B66bfCD7271F378a525885b64315D754E1a32B6",
+  "hash": "0x4295b4000667d6e546f609e8baf6cc0a5971a1b07ef0c32df731c14d3fa76a4a",
+  "status": "FINALIZED",
+  "execution": "SUCCESS",
+  "state": {
+    "owner": "0x1b66bfcd7271f378a525885b64315d754e1a32b6",
+    "game": 813024,
+    "version": 1,
+    "status": "DRAFT"
+  },
+  "notes": "Initial browser acceptance filed a draft. The audit was not broadcast because the signer changed during confirmation. The editor key was held only in browser memory."
+}
